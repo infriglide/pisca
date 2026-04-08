@@ -1,0 +1,25 @@
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Configurações específicas do seu VS Code
+.vscode/.browse.vc.db
+.vscode/.staticwebassets.runtime.json
+.vscode/ipch/
+
+# Arquivos temporários de compilação C++
+*.o
+*.d
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+
+# Arquivos de log e sistema
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Se você tiver senhas de Wi-Fi em um arquivo separado, ignore-o:
+# secrets.h
